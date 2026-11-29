@@ -85,7 +85,7 @@ https://huggingface.co/spaces/elsayedelmandoh/instructor-for-agentic-ai
 2. Go to the Space you want to duplicate.
 3. Click the "Duplicate this Space" button.
 4. Choose a new name and visibility, then Duplicate Space.
-5. In the new Space settings add secrets (GEMINI_API_KEY) and push code.
+5. In the new Space settings add secrets (GROQ_API_KEY) and push code.
 
 ## Contributing
 1. Fork the repository.
@@ -96,4 +96,4 @@ https://huggingface.co/spaces/elsayedelmandoh/instructor-for-agentic-ai
 ## Author
 Developed by Elsayed Elmandoh — NLP Engineer.  
 LinkedIn: https://linkedin.com/in/elsayed-elmandoh-b5849a1b8/  
-X/Twitter: https://x.com/aangpy
+X/Twitter: https://x.com/aangparker
