@@ -12,6 +12,8 @@ short_description: AI-powered Instructor for Agentic AI using Groq and Gradio
 
 # Instructor for Agentic AI
 
+**Live demo:** https://elsayedelmandoh-instructor-for-agentic-ai.hf.space
+
 ## Table of Contents
 - [Overview](#overview)
 - [Project Structure](#project-structure)
